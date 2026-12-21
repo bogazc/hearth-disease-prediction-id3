@@ -22,8 +22,37 @@ spect-hearth/
 │   └── SPECT.test
 ├── figures/            # wykresy zapisywane przez notatnik (01_…png – 11_…png)
 ├── projekt_id3.ipynb
+├── requirements.txt    # biblioteki potrzebne do uruchomienia notatnika
 └── README.md
 ```
+
+## Uruchomienie
+
+Projekt powstał na **Pythonie 3.14**. Wersje bibliotek w `requirements.txt` są przypięte, więc na starszym Pythonie część z nich może się nie zainstalować.
+
+1. Pobierz repozytorium:
+
+   ```bash
+   git clone https://github.com/bogazc/hearth-disease-prediction-id3.git
+   cd hearth-disease-prediction-id3
+   ```
+
+2. Zainstaluj biblioteki (najlepiej w środowisku wirtualnym):
+
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows
+   # source .venv/bin/activate     # Linux / macOS
+   pip install -r requirements.txt
+   ```
+
+3. Otwórz notatnik i uruchom wszystkie komórki po kolei (*Run → Run All Cells*):
+
+   ```bash
+   jupyter notebook projekt_id3.ipynb
+   ```
+
+Notatnik trzeba uruchamiać z głównego katalogu projektu, bo wczytuje dane ze ścieżki względnej `data/`. Wykresy zapisują się w katalogu `figures/`. Najdłużej trwa dobór hiperparametrów (sekcja 8).
 
 ## Przebieg projektu – opis sekcji notatnika
 
